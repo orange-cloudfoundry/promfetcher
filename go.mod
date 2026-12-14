@@ -22,7 +22,7 @@ require (
 	github.com/prometheus/common v0.74.0
 	github.com/russross/blackfriday/v2 v2.1.0
 	github.com/sirupsen/logrus v1.10.2
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 	gopkg.in/yaml.v2 v2.4.0
 )
 
